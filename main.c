@@ -24,8 +24,15 @@ double r1, r2;
     else
         printf(" %.2lf=",c);
     //calcolo dei due risultati
-    r1 = (-b+sqrt((pow(b,2.0))-4.0*(a)*(c)))/(2*a);
-    r2 = (-b-sqrt((pow(b,2.0))-4.0*(a)*(c)))/(2*a);
+    if (a!=0)
+        r1 = (-b+sqrt((pow(b,2.0))-4.0*(a)*(c)))/(2*a);
+    else
+        r1 = (-b+sqrt((pow(b,2.0))-4.0*(a)*(c)))/2;
+
+    if (a!=0)
+        r2 = (-b-sqrt((pow(b,2.0))-4.0*(a)*(c)))/(2*a);
+    else
+        r2 = (-b-sqrt((pow(b,2.0))-4.0*(a)*(c)))/2;
     //stampa a video dei due tipi di risultati
     if ((pow(b,2.0))-4.0*a*c<0)
         printf("valori non reali");
